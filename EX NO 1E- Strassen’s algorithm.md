@@ -1,6 +1,6 @@
 
 # EX 1E Integer Multiplication using Divide and Conquer Approach(Strassen’s algorithm).
-## DATE: 25-08-2025
+## DATE: 17-08-2026
 ## AIM:
 To write a Java program to for given constraints.
 You are given two square matrices A and B of size n × n (where n is a power of 2). Your task is to compute their matrix product using Strassen’s Matrix Multiplication algorithm and return the resulting matrix.
@@ -126,6 +126,6 @@ public class StrassenMatrix {
 The program successfully implemented and the expected output is verified.
 
 ```
-Developed by: DILLI BABU K
-Register Number:  212224110015
+Developed by: THILAK RAJ .P
+Register Number: 212224040353
 ```
