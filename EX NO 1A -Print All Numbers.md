@@ -1,6 +1,6 @@
 
 # EX 1A Print All Numbers 
-## DATE: 09-08-2025
+## DATE: 11-08-2026
 ## AIM:
 To Write a Java program that takes an integer input N from the user and prints all the numbers from 1 to N, separated by spaces, on a single line..
 
@@ -42,6 +42,6 @@ public class Main {
 The program successfully print all the numbers from 1 to N. 
 
 ```
-Developed by: DILLI BABU K
-Register Number:  212224110015
+Developed by: THILAK RAJ .P
+Register Number: 212224040353
 ```
